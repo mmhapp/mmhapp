@@ -6,9 +6,13 @@
 
 [PINN Pharmacokinetics](https://github.com/mmhapp/PINN-Pharmacokinetics/) | Concentration of a drug modelled with ODE-based DL model
 
-[AI Mathematics](https://github.com/mmhapp/AI-Mathematics/) | Backpropagation, Diffusion, and Optimisers derived from scratch
+[LLM for Apple Health](https://github.com/mmhapp/LLM-for-Apple-Health) | ETL pipeline and agentic AI for Apple Watch sensor data
 
-[LLM Biosignals](https://github.com/mmhapp/LLM-Biosignals/) | ETL pipeline and agentic AI for biosignals and Apple Watch data
+[AI Mathematics](https://github.com/mmhapp/AI-Mathematics/) | Derivations for Backpropagation, Diffusion, and Optimisers
+
+[ML in Medical Imaging](https://github.com/mmhapp/ML-in-Medical-Imaging) | ?
+
+[ECG and EEG Analysis](https://github.com/mmhapp/ECG-and-EEG-Analysis) | Acquisition, functions, and statistical tests for biosignals
 
 ## Technology Stack
 
