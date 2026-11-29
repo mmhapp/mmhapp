@@ -4,7 +4,7 @@
 
 [Convolutional Neural Networks in Magnetic Resonance Imaging of Brain Tumours](https://www.utupub.fi/handle/10024/176908) | BSc (Tech) Thesis in Biomedical Engineering
 
-[PINN in Pharmacokinetics](https://github.com/mmhapp/PINN-in-Pharmacokinetics) | Concentration of a drug modelled with ODE-based DL model
+[PINN in Pharmacokinetics](https://github.com/mmhapp/PINN-in-Pharmacokinetics) | Concentration of a drug with ODE-based DL model
 
 [LLM for Apple Health](https://github.com/mmhapp/LLM-for-Apple-Health) | ETL pipeline and agentic AI for Apple Watch sensor data
 
