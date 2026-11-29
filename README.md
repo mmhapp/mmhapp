@@ -10,7 +10,7 @@
 
 [AI Mathematics](https://github.com/mmhapp/AI-Mathematics) | Derivations for Backpropagation, Diffusion, and Optimisers
 
-[ML in Medical Imaging](https://github.com/mmhapp/ML-in-Medical-Imaging) | Pneumonia classification from CT images with CNN
+[ML in Medical Imaging](https://github.com/mmhapp/ML-in-Medical-Imaging) | CNN classifier for Pneumonia radiography images
 
 [ECG and EEG Analysis](https://github.com/mmhapp/ECG-and-EEG-Analysis) | Biosignal acquisition, processing, analysis, and statistics
 
