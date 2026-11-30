@@ -6,7 +6,7 @@
 
 [AI Mathematics](https://github.com/mmhapp/AI-Mathematics) | Derivations for Backpropagation, Diffusion, and Optimisers
 
-[ML in Medical Imaging](https://github.com/mmhapp/ML-in-Medical-Imaging) | CNN classifier for Pneumonia radiography images
+[ML in Medical Imaging](https://github.com/mmhapp/ML-in-Medical-Imaging) | CNN classifier for pneumonia chest radiographs
 
 [PINN in Pharmacokinetics](https://github.com/mmhapp/PINN-in-Pharmacokinetics) | Concentration of a drug with ODE-based DL model
 
