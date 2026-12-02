@@ -8,15 +8,15 @@
 
 [ML in Medical Imaging](https://github.com/mmhapp/ML-in-Medical-Imaging) | CNN classifier for pneumonia chest radiography images
 
-[PINN in Pharmacokinetics](https://github.com/mmhapp/PINN-in-Pharmacokinetics) | Concentration of a drug with ODE-based DL model
+[PINN in Pharmacokinetics](https://github.com/mmhapp/PINN-in-Pharmacokinetics) | Concentration of Theophylline with ODE-based DL model
 
-[LLM for Apple Health](https://github.com/mmhapp/LLM-for-Apple-Health) | ETL pipeline and agentic AI for Apple Watch sensor data
+[LLM and RAG for Apple Health](https://github.com/mmhapp/LLM-for-Apple-Health) | ETL, database, and agentic AI for Apple Watch sensor data
 
-[ECG and EEG Analysis](https://github.com/mmhapp/ECG-and-EEG-Analysis) | Biosignal acquisition, processing, analysis, and statistics
+[ECG and EEG for Health Wearables](https://github.com/mmhapp/ECG-and-EEG-Analysis) | Biosignal acquisition, processing, analysis, and applications
 
 ## Technology Stack
 
-Languages | `Python` | `MATLAB` | `R` | `C` | `SQL`
+Languages | `Python` | `R` | `C` | `MATLAB` | `SQL`
 
 Frameworks | `PyTorch` | `TensorFlow` | `Spark`
 
